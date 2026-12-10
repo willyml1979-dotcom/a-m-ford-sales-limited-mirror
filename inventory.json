@@ -1,16 +1,10 @@
 {
   "dealership": "A M Ford Sales Limited",
-  "generated_at": "2026-11-18T17:06:52",
-  "vehicle_count": 144,
+  "generated_at": "2026-12-10T07:01:28",
+  "vehicle_count": 137,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Ford F-150 2010 for salein Trail",
-      "vin": "1FTFW1EV6AFD28363",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/1510af28287c.html",
-      "condition": "used"
-    },
     {
       "name": "Ford F-250 2011 for salein Trail",
       "vin": "1FT7W2B69BEC49445",
@@ -20,18 +14,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Transit Connect 2015 for salein Trail",
-      "vin": "NM0LS7F74F1202456",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/8baa1d31bc0f.html",
+      "name": "Dodge Journey 2012 for salein Trail",
+      "vin": "3C4PDCAB4CT282011",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/ee4904cd5c2c.html",
       "condition": "used"
-    },
-    {
-      "name": "Honda Civic Sedan 2015 for salein Trail",
-      "vin": "2HGFB2F52FH034823",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/8bd971a39bbb.html",
-      "condition": "used",
-      "price": 19989.0,
-      "price_currency": "CAD"
     },
     {
       "name": "Ford F-150 2016 for salein Trail",
@@ -74,22 +60,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Edge 2019 for salein Trail",
-      "vin": "2FMPK4J90KBB58462",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/3aebb6d48699.html",
-      "condition": "used",
-      "price": 17989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford F-150 2019 for salein Trail",
-      "vin": "1FTEW1EG5KFB07397",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/5a428dcc5ec7.html",
-      "condition": "used",
-      "price": 42989.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford F-150 2020 for salein Trail",
       "vin": "1FTEW1EP4LKD70232",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/dedf4c78dc00.html",
@@ -103,14 +73,6 @@
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/aa0cf31a914a.html",
       "condition": "used",
       "price": 29989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford F-150 2021 for salein Trail",
-      "vin": "1FTFW1E50MKE14571",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/6768f3c974e7.html",
-      "condition": "used",
-      "price": 45989.0,
       "price_currency": "CAD"
     },
     {
@@ -146,12 +108,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Tundra 2022 for salein Trail",
-      "vin": "5TFMA5EC1NX006919",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/9cdd17933d21.html",
-      "condition": "used"
-    },
-    {
       "name": "Ford F-150 2023 for salein Trail",
       "vin": "1FTEW1EP5PKD14208",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/359cf1ae5666.html",
@@ -172,7 +128,15 @@
       "vin": "1FTBW9CG3PKB57802",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/9d33182fe32e.html",
       "condition": "used",
-      "price": 37850.0,
+      "price": 32850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Tacoma 2023 for salein Trail",
+      "vin": "3TYCZ5AN6PT136283",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/d1b8d7c9cbc2.html",
+      "condition": "used",
+      "price": 44989.0,
       "price_currency": "CAD"
     },
     {
@@ -208,17 +172,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford F-150 2025 for salein Trail",
-      "vin": "1FTEW3LPXSFC55690",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/5f72828f2f13.html",
-      "condition": "used",
-      "price": 53989.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Maverick 2025 for salein Trail",
       "vin": "3FTTW8BA3SRB25920",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/eb234ed7c410.html",
+      "condition": "used",
+      "price": 35989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru BRZ 2025 for salein Trail",
+      "vin": "JF1ZDBB15S9702204",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/e74a1cb36cf6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Ford Bronco Sport 2026 for salein Trail",
+      "vin": "3FMCR9BN6TRE02444",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/7cbcc847c8be.html",
       "condition": "used",
       "price": 35989.0,
       "price_currency": "CAD"
@@ -328,15 +298,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2010 Ford F-150 4wd Supercrew 145\" Lin Trail",
-      "vin": "1FTFW1EV6AFD28363",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/b3e74793946d.html",
-      "year": 2010,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used"
-    },
-    {
       "name": "2011 Ford F-250 4wd Crew Cab 156\" Xlin Trail",
       "vin": "1FT7W2B69BEC49445",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/d8a1bed776ee.html",
@@ -348,24 +309,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Ford Transit Connect Xlt Dual Sliding Din Trail",
-      "vin": "NM0LS7F74F1202456",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/f440c0ae7b6a.html",
-      "year": 2015,
-      "make": "Ford",
-      "model": "Transit Connect",
+      "name": "2012 Dodge Journey Fwd 4dr Se Plusin Trail",
+      "vin": "3C4PDCAB4CT282011",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/e7f4a89a0740.html",
+      "year": 2012,
+      "make": "Dodge",
+      "model": "Journey",
       "condition": "used"
-    },
-    {
-      "name": "2015 Honda Civic Sedan 4dr Auto Exin Trail",
-      "vin": "2HGFB2F52FH034823",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/fc22ac4e2283.html",
-      "year": 2015,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 19989.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2016 Ford F-150 4WD SuperCrew Styleside 5-1/2 Ft Box XLTin Trail",
@@ -376,17 +326,6 @@
       "model": "F-150",
       "condition": "used",
       "price": 23989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Ford F-150 4wd Awdin Trail",
-      "vin": "1FTFX1EF6GKE89558",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/d726177551e2.html",
-      "year": 2016,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 19989.0,
       "price_currency": "CAD"
     },
     {
@@ -434,28 +373,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Ford Edge Sel Awdin Trail",
-      "vin": "2FMPK4J90KBB58462",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/1f31ca18fd5c.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "Edge",
-      "condition": "used",
-      "price": 17989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Ford F-150 Limited 4WD SuperCrew 5.5' Boxin Trail",
-      "vin": "1FTEW1EG5KFB07397",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/9423be2419de.html",
-      "year": 2019,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 42989.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Ford F-150 Xlt 4wd Supercrew 5in Trail",
       "vin": "1FTEW1EP4LKD70232",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/514c5cbc94e3.html",
@@ -486,17 +403,6 @@
       "model": "Explorer",
       "condition": "used",
       "price": 29989.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Ford F-150 Xlt 4wd Supercrew 6in Trail",
-      "vin": "1FTFW1E50MKE14571",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/f9ec8782d94c.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 45989.0,
       "price_currency": "CAD"
     },
     {
@@ -544,15 +450,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota Tundra 4x4 Crewmax Platinumin Trail",
-      "vin": "5TFMA5EC1NX006919",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/9d2faad794ba.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "Tundra",
-      "condition": "used"
-    },
-    {
       "name": "2023 Ford F-150 Xlt 4wd Supercrew 6in Trail",
       "vin": "1FTFW1E89PFB01090",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/1b0ec8e95edb.html",
@@ -575,6 +472,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Ford F-150 Lariat 4wd Supercrewin Trail",
+      "vin": "1FTFW1E83PKE84046",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/bb4e2b3adf03.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 46989.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Ford Maverick Xl Awd Supercrewin Trail",
       "vin": "3FTTW8F94PRA92952",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/9fa1d24a9058.html",
@@ -593,7 +501,18 @@
       "make": "Ford",
       "model": "Transit",
       "condition": "used",
-      "price": 37850.0,
+      "price": 32850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Toyota Tacoma 4x4 Double Cab Autoin Trail",
+      "vin": "3TYCZ5AN6PT136283",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/3c86bd9578d1.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "used",
+      "price": 44989.0,
       "price_currency": "CAD"
     },
     {
@@ -641,14 +560,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Ford F-150 Xlt 4wd Supercrew 5in Trail",
-      "vin": "1FTEW3LPXSFC55690",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/b80d211edb41.html",
+      "name": "2025 Ford Bronco Sport Badlands 4x4in Trail",
+      "vin": "3FMCR9DA6SRE38983",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/b37e9ce26415.html",
       "year": 2025,
       "make": "Ford",
-      "model": "F-150",
+      "model": "Bronco Sport",
       "condition": "used",
-      "price": 53989.0,
+      "price": 40989.0,
       "price_currency": "CAD"
     },
     {
@@ -704,6 +623,26 @@
       "model": "F-150",
       "condition": "new",
       "price": 53989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Subaru BRZin Trail",
+      "vin": "JF1ZDBB15S9702204",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/e18efaaba449.html",
+      "year": 2025,
+      "make": "Subaru",
+      "model": "BRZin Trail",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Ford Bronco Sport Big Bend 4x4in Trail",
+      "vin": "3FMCR9BN6TRE02444",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/f17bdbb007dd.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "condition": "used",
+      "price": 35989.0,
       "price_currency": "CAD"
     },
     {
