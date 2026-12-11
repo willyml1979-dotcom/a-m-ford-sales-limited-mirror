@@ -1,6 +1,6 @@
 {
   "dealership": "A M Ford Sales Limited",
-  "generated_at": "2026-12-10T09:00:21",
+  "generated_at": "2026-12-11T02:14:05",
   "vehicle_count": 144,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -21,10 +21,10 @@
     },
     {
       "name": "Ford F-150 2016 for salein Trail",
-      "vin": "1FTFX1EF6GKE89558",
+      "vin": "1FTEW1E82GFC43356",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/e78cf0958500.html",
       "condition": "used",
-      "price": 19989.0,
+      "price": 23989.0,
       "price_currency": "CAD"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "name": "Ford Explorer 2021 for salein Trail",
-      "vin": "1FMSK8FH8MGB62272",
+      "vin": "1FMSK8DH7MGB08917",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/aa0cf31a914a.html",
       "condition": "used",
       "price": 29989.0,
@@ -104,7 +104,7 @@
       "vin": "1GKS2JKT5NR227997",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/used/4af9c35a0c6b.html",
       "condition": "used",
-      "price": 57989.0,
+      "price": 52950.0,
       "price_currency": "CAD"
     },
     {
@@ -399,7 +399,7 @@
       "make": "Ford",
       "model": "Explorer",
       "condition": "used",
-      "price": 32989.0,
+      "price": 29989.0,
       "price_currency": "CAD"
     },
     {
@@ -454,7 +454,7 @@
       "make": "GMC",
       "model": "Yukon XL",
       "condition": "used",
-      "price": 57989.0,
+      "price": 52950.0,
       "price_currency": "CAD"
     },
     {
