@@ -1,7 +1,7 @@
 {
   "dealership": "A M Ford Sales Limited",
-  "generated_at": "2026-12-11T02:14:05",
-  "vehicle_count": 144,
+  "generated_at": "2026-12-11T02:40:03",
+  "vehicle_count": 138,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -643,69 +643,67 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8BA1TRB21530",
+      "name": "2026 Ford Bronco Sportin Trail",
+      "vin": "3FMCR9BN1TRE21371",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/1efccecd29e9.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Maverick",
+      "model": "Bronco",
       "condition": "new",
-      "price": 40690.0,
+      "price": 36640.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8BA1TRB21530",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/69148012e5ff.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 40690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8BA1TRB21530",
+      "name": "2026 Ford Escape PHEVin Trail",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/d28da24dd1a6.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Maverick",
+      "model": "Escape",
       "condition": "new",
-      "price": 40690.0,
+      "price": 41762.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8BA1TRB21530",
+      "name": "2026 Ford Expeditionin Trail",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/3eef10d97c42.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Expeditionin Trail",
+      "condition": "new",
+      "price": 82565.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford Explorerin Trail",
+      "vin": "1FMWK8GC9TGA84653",
+      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/99738aa1171a.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "Explorerin Trail",
+      "condition": "new",
+      "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Ford F-150in Trail",
+      "vin": "1FTFW1FD4TFB64930",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/49d1e5f598b8.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Maverick",
+      "model": "F-150in Trail",
       "condition": "new",
-      "price": 40690.0,
+      "price": 47485.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8BA1TRB21530",
+      "name": "2026 Ford F-150 Hybridin Trail",
+      "vin": "1FTFW5LD5TFC25794",
       "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/011868af9b8f.html",
       "year": 2026,
       "make": "Ford",
-      "model": "Maverick",
+      "model": "F-150",
       "condition": "new",
-      "price": 40690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Ford Maverick ",
-      "vin": "3FTTW8BA1TRB21530",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/ddcb3e39490f.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Maverick",
-      "condition": "new",
-      "price": 40690.0,
+      "price": 65360.0,
       "price_currency": "CAD"
     },
     {
@@ -783,17 +781,6 @@
       "model": "Maverick",
       "condition": "new",
       "price": 40690.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Bronco Base 2 Door 4x4in Trail",
-      "vin": "1FMDE6AH5TLB34060",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/498666a6facb.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new",
-      "price": 56105.0,
       "price_currency": "CAD"
     },
     {
@@ -926,28 +913,6 @@
       "model": "Bronco Sport",
       "condition": "new",
       "price": 51725.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Bronco Sport Big Bend 4x4in Trail",
-      "vin": "3FMCR9BN4TRF38359",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/e6a902848c0c.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new",
-      "price": 42845.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Bronco Sport Outer Banksin Trail",
-      "vin": "3FMCR9CN8TRF23992",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/041e8b7bc536.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Bronco Sport",
-      "condition": "new",
-      "price": 54275.0,
       "price_currency": "CAD"
     },
     {
@@ -1135,28 +1100,6 @@
       "model": "Maverick Hybrid",
       "condition": "new",
       "price": 45095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Mustang Mach-E Premium AWDin Trail",
-      "vin": "3FMTK3SUXTMA11061",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/d065ea8685ca.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 56510.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Ford Mustang Mach-E Premium AWDin Trail",
-      "vin": "3FMTK3SU2TMA23804",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/3476ff2a6fc6.html",
-      "year": 2026,
-      "make": "Ford",
-      "model": "Mustang Mach-E",
-      "condition": "new",
-      "price": 54515.0,
       "price_currency": "CAD"
     },
     {
@@ -1432,17 +1375,6 @@
       "model": "Bronco Sport",
       "condition": "new",
       "price": 43970.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Ford Explorer Activein Trail",
-      "vin": "1FMUK8DH1VGA62429",
-      "url": "https://willyml1979-dotcom.github.io/a-m-ford-sales-limited-mirror/new/6e3ec57b427f.html",
-      "year": 2027,
-      "make": "Ford",
-      "model": "Explorer",
-      "condition": "new",
-      "price": 58345.0,
       "price_currency": "CAD"
     },
     {
